@@ -1,0 +1,13 @@
+﻿node_modules
+.env
+.env.*
+.DS_Store
+.dist
+.vite
+coverage
+server/node_modules
+client/node_modules
+server/dist
+client/dist
+server/.env
+client/.env

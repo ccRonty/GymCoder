@@ -1,0 +1,19 @@
+{
+  "name": "gymcodex",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev:client": "npm --workspace client run dev",
+    "dev:server": "npm --workspace server run dev",
+    "dev": "concurrently -k -n CLIENT,SERVER -c cyan,green \"npm --workspace client run dev\" \"npm --workspace server run dev\"",
+    "build": "npm --workspace client run build",
+    "lint": "npm --workspace client run lint",
+    "server:lint": "npm --workspace server run lint"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
